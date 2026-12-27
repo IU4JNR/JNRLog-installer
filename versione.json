@@ -1,8 +1,8 @@
 {
- "versione": "0.9.1",
- "file": "JNRLog_V0.9.1_Setup.exe",
- "byte": 86240136,
- "sha256": "cc04ec84fb03bcc76a31bc703983cc35b055218518a59371087e18951c294706",
- "url": "https://raw.githubusercontent.com/IU4JNR/JNRLog-installer/file/JNRLog_V0.9.1_Setup.exe",
- "note": "**Suggerimento del nominativo** (Check Partial e Super Check Partial)\n- Nella finestra QSO, a sinistra, compaiono i nominativi che somigliano a quello che scrivi: prima quelli già nel log, con bande e modi, poi quelli degli elenchi (province, soci MDXC, MASTER.DTA).\n- `?` vale per un carattere non capito. Con `~` i nominativi diversi per un solo carattere.\n- Un clic, o Ctrl+Invio per il primo, lo scrive nella casella. Non trasmette e non registra nulla.\n- La colonna si nasconde dal menù Suggerimenti della finestra QSO."
+ "versione": "0.9.2",
+ "file": "JNRLog_V0.9.2_Setup.exe",
+ "byte": 86241212,
+ "sha256": "2d448ea9547f42c9277aba8d5bddfc5c5ca05bf58114327526b5ac0e70389175",
+ "url": "https://raw.githubusercontent.com/IU4JNR/JNRLog-installer/file/JNRLog_V0.9.2_Setup.exe",
+ "note": "**Schema chiaro color sabbia**\n- Niente più bianco pieno: fondi tenui in tutte le finestre e scritte più scure. I colori dei nominativi e del banner restano gli stessi.\n\n**Dimensione dei caratteri**\n- Ogni finestra ha la sua, dall'80% al 200%: Ctrl + e Ctrl -, Ctrl 0 per tornare normale, oppure Ctrl con la rotella del mouse. Nelle finestre QSO c'è anche il menù Caratteri.\n- Crescono insieme caselle, tasti e righe delle tabelle. \"Salva posizione\" la conserva.\n\n**MASTER.DTA e cty.dat**\n- L'installatore chiede se scaricarli: \"Sì, installa e continua\" oppure \"Installa dopo\". Con il tasto Aggiorna la domanda arriva al primo avvio, solo se un file manca o ha più di 30 giorni.\n- Se internet non c'è si continua lo stesso, e restano i file di prima."
 }
