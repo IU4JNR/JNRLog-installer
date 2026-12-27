@@ -2,7 +2,7 @@
 
 Logger da contest per FlexRadio (SmartSDR), di IU4JNR. Windows 10/11 a 64 bit.
 
-**[Scarica JNRLog V0.9.4](https://github.com/IU4JNR/JNRLog-installer/raw/file/JNRLog_V0.9.4_Setup.exe)**
+**[Scarica JNRLog V0.9.5](https://github.com/IU4JNR/JNRLog-installer/raw/file/JNRLog_V0.9.5_Setup.exe)**
 
 Chi ha già JNRLog dalla versione 0.8.5 in poi può premere **Aggiorna** nella barra dei comandi.
 

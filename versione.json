@@ -1,8 +1,8 @@
 {
- "versione": "0.9.4",
- "file": "JNRLog_V0.9.4_Setup.exe",
- "byte": 86273523,
- "sha256": "3a1040001eb834e09c1be6ea00d77f974ed6095fcfa270b5fc6665da2db9a5f3",
- "url": "https://raw.githubusercontent.com/IU4JNR/JNRLog-installer/file/JNRLog_V0.9.4_Setup.exe",
- "note": "**Amplificatore RF2K-S**\n- JNRLog fa da server TCI: l'amplificatore segue la frequenza della slice che trasmette. Chi si collega può solo leggere.\n- Finestra **Amplificatore** con potenza, SWR, temperatura, banda, errori, Operate/Standby e scelta dell'antenna; spia nella barra.\n- In Operate, dopo un cambio di banda, JNRLog trasmette solo quando l'RF2K-S conferma la banda nuova. Se in tre secondi non risponde, avvisa e non trasmette.\n- Si accende in Strumenti > Impostazioni > Amplificatore."
+ "versione": "0.9.5",
+ "file": "JNRLog_V0.9.5_Setup.exe",
+ "byte": 86284390,
+ "sha256": "c68e1c92a2c63b54f75e0721e700453199e818837f66c6bc3e09fa45b692e171",
+ "url": "https://raw.githubusercontent.com/IU4JNR/JNRLog-installer/file/JNRLog_V0.9.5_Setup.exe",
+ "note": "**Radio via TCI (SunSDR con ExpertSDR)**\n- In Strumenti > Impostazioni > Radio si sceglie FlexRadio oppure SDR via TCI.\n- RX1 è la slice A e RX2 la slice B: frequenza, modo, PTT, macro CW, volumi e AGC, IQ per lo skimmer, audio per decodificatore e registrazione, messaggi vocali.\n- Provata solo con una radio simulata: prima di un contest va verificata su carico fittizio."
 }
