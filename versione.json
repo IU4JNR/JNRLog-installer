@@ -1,8 +1,8 @@
 {
- "versione": "0.9.0",
- "file": "JNRLog_V0.9.0_Setup.exe",
- "byte": 86235273,
- "sha256": "f735c081985e7c8291c71cc02c3b6b725472575af3cb2959063096eef6ad9096",
- "url": "https://raw.githubusercontent.com/IU4JNR/JNRLog-installer/file/JNRLog_V0.9.0_Setup.exe",
- "note": "**Mappa delle province** (Finestre > Mappa delle province)\n- Italia, Ticino, Grigioni, San Marino, Vaticano e SMOM, una mappa per banda. Verde se lavorata in CW e SSB, verde chiaro se in uno solo dei due, grigio se manca. Si può scegliere una banda sola o un modo solo.\n- Con il puntatore su una provincia compaiono i nominativi lavorati.\n\n**Keyer vocale in SSB**\n- F1-F12 mandano messaggi vocali, separati dalle macro CW: voce sintetica di Windows, registrazioni, o un misto nello stesso messaggio.\n- Registrazione dal microfono dentro il programma, o da file WAV. Nominativi e numeri usano le lettere e le cifre registrate, se ci sono.\n- Autorun, ESC e interruzione del CQ funzionano come in CW. Il PTT `\\` interrompe il messaggio e ridà il microfono.\n- \"ESM voce\" fa parlare anche Invio: va acceso a parte.\n\n**Rete via internet**\n- Il traffico della rete è cifrato, sempre. Via internet serve una password di almeno 12 caratteri.\n- Una postazione distante che perde il server non trasmette finché non torna.\n- **Aggiornare tutte le postazioni:** la V0.9.0 non si collega alle versioni precedenti.\n\n**Radio**\n- Corretto: in Windows la registrazione UDP presso la radio non partiva. I flussi DAX arrivavano solo grazie all'altro metodo; ora funzionano tutti e due."
+ "versione": "0.9.1",
+ "file": "JNRLog_V0.9.1_Setup.exe",
+ "byte": 86240136,
+ "sha256": "cc04ec84fb03bcc76a31bc703983cc35b055218518a59371087e18951c294706",
+ "url": "https://raw.githubusercontent.com/IU4JNR/JNRLog-installer/file/JNRLog_V0.9.1_Setup.exe",
+ "note": "**Suggerimento del nominativo** (Check Partial e Super Check Partial)\n- Nella finestra QSO, a sinistra, compaiono i nominativi che somigliano a quello che scrivi: prima quelli già nel log, con bande e modi, poi quelli degli elenchi (province, soci MDXC, MASTER.DTA).\n- `?` vale per un carattere non capito. Con `~` i nominativi diversi per un solo carattere.\n- Un clic, o Ctrl+Invio per il primo, lo scrive nella casella. Non trasmette e non registra nulla.\n- La colonna si nasconde dal menù Suggerimenti della finestra QSO."
 }
