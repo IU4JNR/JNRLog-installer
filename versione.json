@@ -1,8 +1,8 @@
 {
- "versione": "0.8.7",
- "file": "JNRLog_V0.8.7_Setup.exe",
- "byte": 86190619,
- "sha256": "134d71e5137d4ec42799081d5b2b7a51822e5987f1ea6a03ff84a49304e250d5",
- "url": "https://raw.githubusercontent.com/IU4JNR/JNRLog-installer/file/JNRLog_V0.8.7_Setup.exe",
- "note": "**Banner del cambio banda**\n- In 160 m: verde \"OK 160\" da 10 a 2 minuti, giallo \"ATTENZIONE\" da 1:59 a zero, rosso \"CAMBIA BANDA\" oltre i dieci minuti, con il tempo in più.\n- In 80 e 40 m, nelle categorie multi: giallo \"CAMBIO BANDA NON CONSENTITO\" con il tempo che manca, poi verde \"PUOI CAMBIARE BANDA\" senza timer.\n- I minuti partono dal primo QSO nella banda. Il banner sente subito il cambio della slice che trasmette, ma il tempo resta fermo fino al primo QSO; se si torna indietro senza averne fatti, riprende il conto di prima.\n- Tornando in 160 m durante la pausa: rosso \"160 m IN PAUSA\".\n- Corretto: una multi può uscire dai 160 m quando vuole, senza avvisi. Un QSO fatto in 160 m oltre il limite non fa ripartire i dieci minuti.\n\n**Cabrillo**\n- `CONTEST: CQBB`, come nell'esempio del regolamento MDXC.\n\n**Cambio banda**\n- Tre pulsanti, 160, 80 e 40, sotto i rapporti di ogni finestra QSO. Portano la slice sull'ultima frequenza usata in quella banda e in quel modo; il nominativo scritto resta. La banda attuale è evidenziata.\n\n**Aggiorna**\n- Se GitHub non risponde per qualche istante, riprova da solo."
+ "versione": "0.8.8",
+ "file": "JNRLog_V0.8.8_Setup.exe",
+ "byte": 86195205,
+ "sha256": "88c21aaf4201dbb1d4c6c269245d48ff681f4fb0e866599c29f02010f7ea76ae",
+ "url": "https://raw.githubusercontent.com/IU4JNR/JNRLog-installer/file/JNRLog_V0.8.8_Setup.exe",
+ "note": "- Casella **N. MDXC**: solo cifre, anche incollando. Vale anche in Correggi e nei dati di stazione. Nel file dei soci le righe con un numero non valido vengono saltate e segnalate.\n- Casella **Provincia**: solo lettere e solo sigle dell'elenco del contest. Una sigla che non esiste diventa rossa e Invio non va avanti: il QSO non si registra finché non è giusta.\n- La verifica del log segnala i numeri MDXC non validi dei log già iniziati."
 }
