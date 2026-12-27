@@ -1,8 +1,8 @@
 {
- "versione": "1.0",
- "file": "JNRLog_V1.0_Setup.exe",
- "byte": 86310933,
- "sha256": "3cacf12226382d734bdd30ed3b7ed66cc997f43a137c9040674ee6c99ed23b7c",
- "url": "https://raw.githubusercontent.com/IU4JNR/JNRLog-installer/file/JNRLog_V1.0_Setup.exe",
- "note": "**Finestra QSO**\n- Sotto Provincia e N. MDXC, un pallino per 160, 80 e 40: verde se la provincia è già lavorata in quella banda, giallo se manca. Vale il modo in uso.\n\n**Caratteri**\n- Dopo aver ingrandito e rimpicciolito i caratteri, i pulsanti tornano alla misura giusta.\n\n**CW con il TCI**\n- Il manipolatore di JNRLog, provato con un SunSDR2DX, è il modo normale: il relè non scatta due volte. Da PTT a CW parte da 20 ms.\n- Restano due modi, Manipolatore e Macro di ExpertSDR. Tolto quello in cui la radio passava in trasmissione da sola: tagliava il primo carattere.\n- In Impostazioni > TCI, una nota per l'uso remoto."
+ "versione": "1.1",
+ "file": "JNRLog_V1.1_Setup.exe",
+ "byte": 86323517,
+ "sha256": "2957d89521c2fc4e2fcbd3770957d18fb7c950770db7a629ac9d65acd8d293c0",
+ "url": "https://raw.githubusercontent.com/IU4JNR/JNRLog-installer/file/JNRLog_V1.1_Setup.exe",
+ "note": "**Cornici a scomparsa**\n- Titolo, menù e pulsanti delle finestre compaiono portando il mouse sul bordo alto, e spariscono mezzo secondo dopo. Il contenuto non si sposta.\n- Le finestre si spostano dal titolo, si allargano dai bordi e si agganciano tra loro e allo schermo. Alt mostra la cornice della finestra attiva.\n- Finestre > **Cornici a scomparsa** le accende e le spegne. Barra principale, Impostazioni, Volumi e Verifica tengono la cornice normale.\n\n**Decodificatori CW separati**\n- Uno per slice, in una finestra propria senza cornice, su una o più righe. La riga in fondo alla finestra QSO non c'è più.\n- Con il tasto destro: colore del testo e dello sfondo, dimensione del carattere, trasparenza del solo sfondo, sempre in primo piano.\n- Un clic su un nominativo lo mette nella casella. Trascinando il testo la finestra si sposta.\n\n**Versioni beta**\n- Impostazioni > Programma > **Ricevi le versioni beta**. Chi non la accende riceve solo le versioni definitive."
 }
