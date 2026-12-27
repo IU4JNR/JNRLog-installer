@@ -1,8 +1,8 @@
 {
- "versione": "0.8.9",
- "file": "JNRLog_V0.8.9_Setup.exe",
- "byte": 86196759,
- "sha256": "f5bec9aa76c8ebb022652fe7e99dfeba659772d6eab013d1f4b219e37da1f865",
- "url": "https://raw.githubusercontent.com/IU4JNR/JNRLog-installer/file/JNRLog_V0.8.9_Setup.exe",
- "note": "**Autorun e due finestre QSO**\n- Con l'Autorun acceso su una finestra si può ascoltare sull'altra: i CQ continuano. Appena si trasmette dall'altra (Invio, tasto funzione o PTT in fonia) il CQ si interrompe subito e, dopo il ritardo \"Cambio slice\", parte il messaggio.\n- L'Autorun resta in attesa finché non si torna nella sua finestra, con TAB o con un clic: riprende dopo la sua pausa. Se lì c'è un nominativo scritto si spegne.\n- Si interrompe solo il CQ: un rapporto o una chiusura in corso si finiscono sempre."
+ "versione": "0.9.0",
+ "file": "JNRLog_V0.9.0_Setup.exe",
+ "byte": 86235273,
+ "sha256": "f735c081985e7c8291c71cc02c3b6b725472575af3cb2959063096eef6ad9096",
+ "url": "https://raw.githubusercontent.com/IU4JNR/JNRLog-installer/file/JNRLog_V0.9.0_Setup.exe",
+ "note": "**Mappa delle province** (Finestre > Mappa delle province)\n- Italia, Ticino, Grigioni, San Marino, Vaticano e SMOM, una mappa per banda. Verde se lavorata in CW e SSB, verde chiaro se in uno solo dei due, grigio se manca. Si può scegliere una banda sola o un modo solo.\n- Con il puntatore su una provincia compaiono i nominativi lavorati.\n\n**Keyer vocale in SSB**\n- F1-F12 mandano messaggi vocali, separati dalle macro CW: voce sintetica di Windows, registrazioni, o un misto nello stesso messaggio.\n- Registrazione dal microfono dentro il programma, o da file WAV. Nominativi e numeri usano le lettere e le cifre registrate, se ci sono.\n- Autorun, ESC e interruzione del CQ funzionano come in CW. Il PTT `\\` interrompe il messaggio e ridà il microfono.\n- \"ESM voce\" fa parlare anche Invio: va acceso a parte.\n\n**Rete via internet**\n- Il traffico della rete è cifrato, sempre. Via internet serve una password di almeno 12 caratteri.\n- Una postazione distante che perde il server non trasmette finché non torna.\n- **Aggiornare tutte le postazioni:** la V0.9.0 non si collega alle versioni precedenti.\n\n**Radio**\n- Corretto: in Windows la registrazione UDP presso la radio non partiva. I flussi DAX arrivavano solo grazie all'altro metodo; ora funzionano tutti e due."
 }
