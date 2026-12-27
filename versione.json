@@ -1,8 +1,8 @@
 {
- "versione": "0.8.4",
- "file": "JNRLog_V0.8.4_Setup.exe",
- "byte": 86186805,
- "sha256": "eae03d5203a47a8f36cd386adbc7c55613ba08060ed1cbd6d791a2ffdd80a645",
- "url": "https://raw.githubusercontent.com/IU4JNR/JNRLog-installer/file/JNRLog_V0.8.4_Setup.exe",
- "note": "- Finestra Macro CW: tolto lo spazio vuoto in alto. Tutto il resto come nella 0.8.3."
+ "versione": "0.8.5",
+ "file": "JNRLog_V0.8.5_Setup.exe",
+ "byte": 86188379,
+ "sha256": "26809966812a53815bbb0c958018f67602b86b8f495485c72e01d5791f43cce5",
+ "url": "https://raw.githubusercontent.com/IU4JNR/JNRLog-installer/file/JNRLog_V0.8.5_Setup.exe",
+ "note": "- **Aggiorna funziona senza chiave.** Gli installatori stanno in un repository pubblico (IU4JNR/JNRLog-installer); il file scaricato viene controllato prima di installarlo.\n- Volumi della slice A, pulsante **Sincronizza A e B**: la slice B segue volumi, monitor, muto e AGC (modo e soglia) della A. Il bilanciamento da non attiva è opposto: A a sinistra, B a destra. L'AGC segue anche le modifiche fatte in SmartSDR sulla A."
 }
