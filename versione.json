@@ -1,8 +1,8 @@
 {
- "versione": "0.9.8",
- "file": "JNRLog_V0.9.8_Setup.exe",
- "byte": 86298314,
- "sha256": "09d2f79a14bb2d18c1ac8de2fa2ac01a0c271a744d697fe23e94d8975b1f6528",
- "url": "https://raw.githubusercontent.com/IU4JNR/JNRLog-installer/file/JNRLog_V0.9.8_Setup.exe",
- "note": "**Statistiche**\n- Il traguardo può essere un file **Cabrillo**, oltre che ADIF.\n- Ora per ora: la colonna di oggi e quella del traguardo sono affiancate, sottili e di colore diverso. Scegliendo un traguardo la vista ora per ora si accende da sola.\n- Finestra più piccola.\n\n**Verifica del log**\n- Segnala tutte le violazioni del cambio banda: oltre 10 minuti in 160 m, ritorno prima della fine della pausa, multi che lascia una banda prima di 10 minuti. I minuti sono quelli del Cabrillo, senza secondi.\n- Segnala i QSO fuori dal band plan.\n- Le violazioni del regolamento sono in rosso e vengono per prime.\n\n**Broadcast dati**\n- Strumenti > Impostazioni > Broadcast dati: Call lookup, QSO e Radio, ognuno con la sua spunta.\n- UDP nel formato di N1MM Logger+, porta 12060 modificabile, uno o più indirizzi.\n\n**Menù**\n- Finestre: la spunta indica le finestre aperte. Scegliendo una voce spuntata la finestra si chiude, tranne QSO 1.\n- Strumenti: Impostazioni è la prima voce."
+ "versione": "0.9.9",
+ "file": "JNRLog_V0.9.9_Setup.exe",
+ "byte": 86300313,
+ "sha256": "2052cef9f3a3367e42c8ad21255962e79fec6507e3d5238ad6141280b8d771a2",
+ "url": "https://raw.githubusercontent.com/IU4JNR/JNRLog-installer/file/JNRLog_V0.9.9_Setup.exe",
+ "note": "**PTT con il TCI (SunSDR)**\n- A fine macro JNRLog non stacca più il PTT: la radio torna in ricezione da sola quando ha finito l'ultimo carattere.\n- ESC ferma il testo e lascia finire il carattere in corso. Se dopo un secondo la radio trasmette ancora, JNRLog la stacca.\n- Una macro senza `>` e `<` è un comando solo. \"Da TX a RX\" con il TCI si regola in ExpertSDR.\n- **Radio > Mostra il diario TCI:** i comandi mandati e ricevuti, con l'ora al millisecondo.\n\n**Regola dei 10 minuti**\n- Il banner conta i minuti come il regolamento, senza secondi: primo QSO in 160 m alle 18:33, ultimo valido alle 18:42, ritorno dalle 18:53. Vale anche per la permanenza delle multi."
 }
