@@ -1,8 +1,8 @@
 {
- "versione": "0.9.9",
- "file": "JNRLog_V0.9.9_Setup.exe",
- "byte": 86300313,
- "sha256": "2052cef9f3a3367e42c8ad21255962e79fec6507e3d5238ad6141280b8d771a2",
- "url": "https://raw.githubusercontent.com/IU4JNR/JNRLog-installer/file/JNRLog_V0.9.9_Setup.exe",
- "note": "**PTT con il TCI (SunSDR)**\n- A fine macro JNRLog non stacca più il PTT: la radio torna in ricezione da sola quando ha finito l'ultimo carattere.\n- ESC ferma il testo e lascia finire il carattere in corso. Se dopo un secondo la radio trasmette ancora, JNRLog la stacca.\n- Una macro senza `>` e `<` è un comando solo. \"Da TX a RX\" con il TCI si regola in ExpertSDR.\n- **Radio > Mostra il diario TCI:** i comandi mandati e ricevuti, con l'ora al millisecondo.\n\n**Regola dei 10 minuti**\n- Il banner conta i minuti come il regolamento, senza secondi: primo QSO in 160 m alle 18:33, ultimo valido alle 18:42, ritorno dalle 18:53. Vale anche per la permanenza delle multi."
+ "versione": "0.9.10",
+ "file": "JNRLog_V0.9.10_Setup.exe",
+ "byte": 86308819,
+ "sha256": "4cad3466ce92c820c4a6dd40d279c922a2cda2498a5089d89457d470e22d5cbc",
+ "url": "https://raw.githubusercontent.com/IU4JNR/JNRLog-installer/file/JNRLog_V0.9.10_Setup.exe",
+ "note": "**CW con il TCI: manipolatore di JNRLog**\n- Punti e linee li calcola JNRLog e li manda alla radio come un tasto. La radio stacca quando il CW è finito.\n- ESC si ferma al punto o alla linea in corso. `>` e `<` non dividono più il messaggio.\n- Impostazioni > **TCI**: collegamento, modo, misure di punti, linee e pause, attesa tra PTT e primo segno.\n\n**Impostazioni > Diagnostica**\n- Stato di radio, skimmer, audio, cluster, amplificatore e rete, da leggere o copiare.\n- **Prova PTT:** lo stesso messaggio nei tre modi del TCI, per scegliere quello che stacca pulito.\n- Diario TCI, diario del programma e cartella dei dati.\n\n**Altro**\n- Registrazione: **TCI** tra le fonti.\n- Punteggio: tolto l'elenco delle province mancanti. Restano nella Mappa delle province."
 }
