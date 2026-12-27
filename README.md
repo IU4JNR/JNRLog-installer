@@ -6,5 +6,4 @@ Logger da contest per FlexRadio (SmartSDR), di IU4JNR. Windows 10/11 a 64 bit.
 
 Chi ha già JNRLog dalla versione 0.8.5 in poi può premere **Aggiorna** nella barra dei comandi.
 
-Versione di prova: usare in parallelo il proprio logger abituale finché non è stata provata in aria.
-Qui ci sono solo gli installatori e le note di versione.
+Qui c'è solo l'ultima versione, con le sue note. Prima di un contest fai una prova con un log di prova e la tua radio.
