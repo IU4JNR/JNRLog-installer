@@ -1,8 +1,8 @@
 {
- "versione": "0.9.7",
- "file": "JNRLog_V0.9.7_Setup.exe",
- "byte": 86291696,
- "sha256": "8be0027bb70ddb91d52acca8bac4dc9f32e6f80fd17a0e33ccac2724079e69d2",
- "url": "https://raw.githubusercontent.com/IU4JNR/JNRLog-installer/file/JNRLog_V0.9.7_Setup.exe",
- "note": "**Rete fino a 15 PC**\n- Nomi nuovi: Run CW, Run SSB, Corun CW, Corun SSB, Multi 1, Multi 2, Inband CW, Inband SSB, poi PC9 - PC15. Il numero del PC è il posto nell'elenco.\n- La seconda slice dello stesso PC compare da sola con il nome del PC e **_B**, per esempio \"Run CW_B\".\n- La finestra **Rete** mostra ogni PC e ogni slice aperta con operatore, frequenza e modo, e un quadratino rosso su chi trasmette. Chi si scollega resta in elenco per mezz'ora.\n- Ogni QSO ricorda anche la slice. Nel Cabrillo resta 0 o 1.\n- Tutti i PC in rete devono avere la V0.9.7.\n\n**F2 a casella vuota**\n- Dopo un QSO, F2 ripete nominativo e scambio all'ultimo lavorato in quella finestra. Trasmette soltanto: caselle e log non cambiano.\n\n**Correzioni**\n- Le voci del menù Configurazione si leggono anche nel tema scuro."
+ "versione": "0.9.8",
+ "file": "JNRLog_V0.9.8_Setup.exe",
+ "byte": 86298314,
+ "sha256": "09d2f79a14bb2d18c1ac8de2fa2ac01a0c271a744d697fe23e94d8975b1f6528",
+ "url": "https://raw.githubusercontent.com/IU4JNR/JNRLog-installer/file/JNRLog_V0.9.8_Setup.exe",
+ "note": "**Statistiche**\n- Il traguardo può essere un file **Cabrillo**, oltre che ADIF.\n- Ora per ora: la colonna di oggi e quella del traguardo sono affiancate, sottili e di colore diverso. Scegliendo un traguardo la vista ora per ora si accende da sola.\n- Finestra più piccola.\n\n**Verifica del log**\n- Segnala tutte le violazioni del cambio banda: oltre 10 minuti in 160 m, ritorno prima della fine della pausa, multi che lascia una banda prima di 10 minuti. I minuti sono quelli del Cabrillo, senza secondi.\n- Segnala i QSO fuori dal band plan.\n- Le violazioni del regolamento sono in rosso e vengono per prime.\n\n**Broadcast dati**\n- Strumenti > Impostazioni > Broadcast dati: Call lookup, QSO e Radio, ognuno con la sua spunta.\n- UDP nel formato di N1MM Logger+, porta 12060 modificabile, uno o più indirizzi.\n\n**Menù**\n- Finestre: la spunta indica le finestre aperte. Scegliendo una voce spuntata la finestra si chiude, tranne QSO 1.\n- Strumenti: Impostazioni è la prima voce."
 }
