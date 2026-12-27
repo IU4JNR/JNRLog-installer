@@ -1,8 +1,8 @@
 {
- "versione": "0.9.5",
- "file": "JNRLog_V0.9.5_Setup.exe",
- "byte": 86284390,
- "sha256": "c68e1c92a2c63b54f75e0721e700453199e818837f66c6bc3e09fa45b692e171",
- "url": "https://raw.githubusercontent.com/IU4JNR/JNRLog-installer/file/JNRLog_V0.9.5_Setup.exe",
- "note": "**Radio via TCI (SunSDR con ExpertSDR)**\n- In Strumenti > Impostazioni > Radio si sceglie FlexRadio oppure SDR via TCI.\n- RX1 è la slice A e RX2 la slice B: frequenza, modo, PTT, macro CW, volumi e AGC, IQ per lo skimmer, audio per decodificatore e registrazione, messaggi vocali.\n- Provata solo con una radio simulata: prima di un contest va verificata su carico fittizio."
+ "versione": "0.9.6",
+ "file": "JNRLog_V0.9.6_Setup.exe",
+ "byte": 86290639,
+ "sha256": "5b5f81573a5a2565733e7cdcca3edc41798045d7d7fbe680d3923c82f3852372",
+ "url": "https://raw.githubusercontent.com/IU4JNR/JNRLog-installer/file/JNRLog_V0.9.6_Setup.exe",
+ "note": "**Profili di configurazione**\n- Il menù **Configurazione** prende il posto di \"Salva configurazione\". Un profilo contiene tutto il setup: una slice o SO2V, volumi, macro, radio, amplificatore, finestre aperte, posizioni e caratteri.\n- Salva come profilo, richiama con un clic, aggiorna, rinomina, duplica, cancella, esporta e importa.\n- Si richiama a log aperto, senza riavviare e senza toccare i QSO. In trasmissione non si può.\n- Se il setup è cambiato, JNRLog chiede se salvare le modifiche prima di passare a un altro profilo.\n- I profili entrano anche nella copia completa."
 }
