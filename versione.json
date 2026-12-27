@@ -1,8 +1,8 @@
 {
- "versione": "0.8.8",
- "file": "JNRLog_V0.8.8_Setup.exe",
- "byte": 86195205,
- "sha256": "88c21aaf4201dbb1d4c6c269245d48ff681f4fb0e866599c29f02010f7ea76ae",
- "url": "https://raw.githubusercontent.com/IU4JNR/JNRLog-installer/file/JNRLog_V0.8.8_Setup.exe",
- "note": "- Casella **N. MDXC**: solo cifre, anche incollando. Vale anche in Correggi e nei dati di stazione. Nel file dei soci le righe con un numero non valido vengono saltate e segnalate.\n- Casella **Provincia**: solo lettere e solo sigle dell'elenco del contest. Una sigla che non esiste diventa rossa e Invio non va avanti: il QSO non si registra finché non è giusta.\n- La verifica del log segnala i numeri MDXC non validi dei log già iniziati."
+ "versione": "0.8.9",
+ "file": "JNRLog_V0.8.9_Setup.exe",
+ "byte": 86196759,
+ "sha256": "f5bec9aa76c8ebb022652fe7e99dfeba659772d6eab013d1f4b219e37da1f865",
+ "url": "https://raw.githubusercontent.com/IU4JNR/JNRLog-installer/file/JNRLog_V0.8.9_Setup.exe",
+ "note": "**Autorun e due finestre QSO**\n- Con l'Autorun acceso su una finestra si può ascoltare sull'altra: i CQ continuano. Appena si trasmette dall'altra (Invio, tasto funzione o PTT in fonia) il CQ si interrompe subito e, dopo il ritardo \"Cambio slice\", parte il messaggio.\n- L'Autorun resta in attesa finché non si torna nella sua finestra, con TAB o con un clic: riprende dopo la sua pausa. Se lì c'è un nominativo scritto si spegne.\n- Si interrompe solo il CQ: un rapporto o una chiusura in corso si finiscono sempre."
 }
