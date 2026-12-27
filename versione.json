@@ -1,8 +1,8 @@
 {
- "versione": "0.9.3",
- "file": "JNRLog_V0.9.3_Setup.exe",
- "byte": 86251640,
- "sha256": "c0a4735137cbd2ee8d47b038a5bd9808494afe97bd73afcd52578e4e85a3ca18",
- "url": "https://raw.githubusercontent.com/IU4JNR/JNRLog-installer/file/JNRLog_V0.9.3_Setup.exe",
- "note": "**Menù Log**\n- **Salva copia completa**: un solo file `.jnrpack` con tutto il log (correzioni, operatori, turni) e le impostazioni: macro CW, messaggi vocali e registrazioni, nominativi, band plan, posizione delle finestre. L'audio dei QSO si aggiunge con una spunta. La password della rete non c'è mai.\n- **Apri copia completa**: tutto, solo il log o solo le impostazioni. Di quello che si sostituisce resta una copia nella cartella dei dati, in \"copie\".\n- **Esporta ADIF**: per il log di stazione e per gli altri programmi. Il Cabrillo resta nel menù File.\n- **Sincronizza**: unisce due copie dello stesso log, senza doppioni e nei due versi, con un file oppure con una cartella (chiavetta, OneDrive, disco di rete), anche ogni 5 minuti. Le impostazioni non si toccano."
+ "versione": "0.9.4",
+ "file": "JNRLog_V0.9.4_Setup.exe",
+ "byte": 86273523,
+ "sha256": "3a1040001eb834e09c1be6ea00d77f974ed6095fcfa270b5fc6665da2db9a5f3",
+ "url": "https://raw.githubusercontent.com/IU4JNR/JNRLog-installer/file/JNRLog_V0.9.4_Setup.exe",
+ "note": "**Amplificatore RF2K-S**\n- JNRLog fa da server TCI: l'amplificatore segue la frequenza della slice che trasmette. Chi si collega può solo leggere.\n- Finestra **Amplificatore** con potenza, SWR, temperatura, banda, errori, Operate/Standby e scelta dell'antenna; spia nella barra.\n- In Operate, dopo un cambio di banda, JNRLog trasmette solo quando l'RF2K-S conferma la banda nuova. Se in tre secondi non risponde, avvisa e non trasmette.\n- Si accende in Strumenti > Impostazioni > Amplificatore."
 }
