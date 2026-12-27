@@ -1,4 +1,4 @@
-# JNRLog - installatori
+# JNRLog - installer
 
 Logger da contest per FlexRadio (SmartSDR) e SunSDR (TCI), di IU4JNR. Windows 10/11 a 64 bit.
 
