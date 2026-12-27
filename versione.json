@@ -1,8 +1,8 @@
 {
- "versione": "0.9.6",
- "file": "JNRLog_V0.9.6_Setup.exe",
- "byte": 86290639,
- "sha256": "5b5f81573a5a2565733e7cdcca3edc41798045d7d7fbe680d3923c82f3852372",
- "url": "https://raw.githubusercontent.com/IU4JNR/JNRLog-installer/file/JNRLog_V0.9.6_Setup.exe",
- "note": "**Profili di configurazione**\n- Il menù **Configurazione** prende il posto di \"Salva configurazione\". Un profilo contiene tutto il setup: una slice o SO2V, volumi, macro, radio, amplificatore, finestre aperte, posizioni e caratteri.\n- Salva come profilo, richiama con un clic, aggiorna, rinomina, duplica, cancella, esporta e importa.\n- Si richiama a log aperto, senza riavviare e senza toccare i QSO. In trasmissione non si può.\n- Se il setup è cambiato, JNRLog chiede se salvare le modifiche prima di passare a un altro profilo.\n- I profili entrano anche nella copia completa."
+ "versione": "0.9.7",
+ "file": "JNRLog_V0.9.7_Setup.exe",
+ "byte": 86291696,
+ "sha256": "8be0027bb70ddb91d52acca8bac4dc9f32e6f80fd17a0e33ccac2724079e69d2",
+ "url": "https://raw.githubusercontent.com/IU4JNR/JNRLog-installer/file/JNRLog_V0.9.7_Setup.exe",
+ "note": "**Rete fino a 15 PC**\n- Nomi nuovi: Run CW, Run SSB, Corun CW, Corun SSB, Multi 1, Multi 2, Inband CW, Inband SSB, poi PC9 - PC15. Il numero del PC è il posto nell'elenco.\n- La seconda slice dello stesso PC compare da sola con il nome del PC e **_B**, per esempio \"Run CW_B\".\n- La finestra **Rete** mostra ogni PC e ogni slice aperta con operatore, frequenza e modo, e un quadratino rosso su chi trasmette. Chi si scollega resta in elenco per mezz'ora.\n- Ogni QSO ricorda anche la slice. Nel Cabrillo resta 0 o 1.\n- Tutti i PC in rete devono avere la V0.9.7.\n\n**F2 a casella vuota**\n- Dopo un QSO, F2 ripete nominativo e scambio all'ultimo lavorato in quella finestra. Trasmette soltanto: caselle e log non cambiano.\n\n**Correzioni**\n- Le voci del menù Configurazione si leggono anche nel tema scuro."
 }
