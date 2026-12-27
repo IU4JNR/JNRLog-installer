@@ -1,8 +1,8 @@
 {
- "versione": "0.9.10",
- "file": "JNRLog_V0.9.10_Setup.exe",
- "byte": 86308819,
- "sha256": "4cad3466ce92c820c4a6dd40d279c922a2cda2498a5089d89457d470e22d5cbc",
- "url": "https://raw.githubusercontent.com/IU4JNR/JNRLog-installer/file/JNRLog_V0.9.10_Setup.exe",
- "note": "**CW con il TCI: manipolatore di JNRLog**\n- Punti e linee li calcola JNRLog e li manda alla radio come un tasto. La radio stacca quando il CW è finito.\n- ESC si ferma al punto o alla linea in corso. `>` e `<` non dividono più il messaggio.\n- Impostazioni > **TCI**: collegamento, modo, misure di punti, linee e pause, attesa tra PTT e primo segno.\n\n**Impostazioni > Diagnostica**\n- Stato di radio, skimmer, audio, cluster, amplificatore e rete, da leggere o copiare.\n- **Prova PTT:** lo stesso messaggio nei tre modi del TCI, per scegliere quello che stacca pulito.\n- Diario TCI, diario del programma e cartella dei dati.\n\n**Altro**\n- Registrazione: **TCI** tra le fonti.\n- Punteggio: tolto l'elenco delle province mancanti. Restano nella Mappa delle province."
+ "versione": "1.0",
+ "file": "JNRLog_V1.0_Setup.exe",
+ "byte": 86310933,
+ "sha256": "3cacf12226382d734bdd30ed3b7ed66cc997f43a137c9040674ee6c99ed23b7c",
+ "url": "https://raw.githubusercontent.com/IU4JNR/JNRLog-installer/file/JNRLog_V1.0_Setup.exe",
+ "note": "**Finestra QSO**\n- Sotto Provincia e N. MDXC, un pallino per 160, 80 e 40: verde se la provincia è già lavorata in quella banda, giallo se manca. Vale il modo in uso.\n\n**Caratteri**\n- Dopo aver ingrandito e rimpicciolito i caratteri, i pulsanti tornano alla misura giusta.\n\n**CW con il TCI**\n- Il manipolatore di JNRLog, provato con un SunSDR2DX, è il modo normale: il relè non scatta due volte. Da PTT a CW parte da 20 ms.\n- Restano due modi, Manipolatore e Macro di ExpertSDR. Tolto quello in cui la radio passava in trasmissione da sola: tagliava il primo carattere.\n- In Impostazioni > TCI, una nota per l'uso remoto."
 }
