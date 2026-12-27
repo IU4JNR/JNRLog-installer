@@ -1,8 +1,8 @@
 {
- "versione": "0.8.6",
- "file": "JNRLog_V0.8.6_Setup.exe",
- "byte": 86191635,
- "sha256": "a763cbfa715f81d80903181c2e43c176deec4ffa47b5466b1e8e8d987a67532e",
- "url": "https://raw.githubusercontent.com/IU4JNR/JNRLog-installer/file/JNRLog_V0.8.6_Setup.exe",
- "note": "**Band plan** (Strumenti > Impostazioni, scheda Radio)\n- Una tabella con la parte CW e la parte SSB di 160, 80 e 40 m. La parte CW è anche il limite dello skimmer e sostituisce la casella \"Segmenti CW\": se l'avevi cambiata, i tuoi limiti restano.\n- La finestra Spot mostra solo stazioni lavorabili: dentro il band plan, ammesse dal contest e dalla categoria.\n- In CW fuori dal band plan compare \"FUORI BAND PLAN CW\" e le macro non partono; per registrare serve un secondo Invio. Nei log di prova le macro partono lo stesso.\n\n**Spot**\n- Corretto: con \"Solo banda attuale\" e la radio fuori dai limiti del contest (per esempio 1811 kHz) comparivano spot di altre bande. Ora vale la banda vera della slice a cui vanno gli spot.\n\n**Salvataggio del QSO**\n- Dopo Invio dalla casella N. MDXC passa mezzo secondo prima che il QSO vada in log. ESC lo annulla e lascia i dati da correggere; qualunque altro tasto lo salva subito. L'attesa si regola nella scheda CW."
+ "versione": "0.8.7",
+ "file": "JNRLog_V0.8.7_Setup.exe",
+ "byte": 86190619,
+ "sha256": "134d71e5137d4ec42799081d5b2b7a51822e5987f1ea6a03ff84a49304e250d5",
+ "url": "https://raw.githubusercontent.com/IU4JNR/JNRLog-installer/file/JNRLog_V0.8.7_Setup.exe",
+ "note": "**Banner del cambio banda**\n- In 160 m: verde \"OK 160\" da 10 a 2 minuti, giallo \"ATTENZIONE\" da 1:59 a zero, rosso \"CAMBIA BANDA\" oltre i dieci minuti, con il tempo in più.\n- In 80 e 40 m, nelle categorie multi: giallo \"CAMBIO BANDA NON CONSENTITO\" con il tempo che manca, poi verde \"PUOI CAMBIARE BANDA\" senza timer.\n- I minuti partono dal primo QSO nella banda. Il banner sente subito il cambio della slice che trasmette, ma il tempo resta fermo fino al primo QSO; se si torna indietro senza averne fatti, riprende il conto di prima.\n- Tornando in 160 m durante la pausa: rosso \"160 m IN PAUSA\".\n- Corretto: una multi può uscire dai 160 m quando vuole, senza avvisi. Un QSO fatto in 160 m oltre il limite non fa ripartire i dieci minuti.\n\n**Cabrillo**\n- `CONTEST: CQBB`, come nell'esempio del regolamento MDXC.\n\n**Cambio banda**\n- Tre pulsanti, 160, 80 e 40, sotto i rapporti di ogni finestra QSO. Portano la slice sull'ultima frequenza usata in quella banda e in quel modo; il nominativo scritto resta. La banda attuale è evidenziata.\n\n**Aggiorna**\n- Se GitHub non risponde per qualche istante, riprova da solo."
 }
