@@ -1,0 +1,9 @@
+{
+ "versione": "1.0.1",
+ "file": "JNRLog_V1.0.1-beta1_Setup.exe",
+ "byte": 86325664,
+ "sha256": "dc6070098f7d927c0dbdeed28136f05b1c32d0f66514f8d877259371fad2e137",
+ "url": "https://raw.githubusercontent.com/IU4JNR/JNRLog-installer/file/JNRLog_V1.0.1-beta1_Setup.exe",
+ "note": "Versione di prova: per un contest usa la V1.0.\n\n**Cornici a scomparsa**\n- Titolo, menù e pulsanti delle finestre compaiono portando il mouse sul bordo alto, e spariscono mezzo secondo dopo. Il contenuto non si sposta.\n- Le finestre si spostano dal titolo, si allargano dai bordi e si agganciano tra loro e allo schermo. Alt mostra la cornice della finestra attiva.\n- Finestre > **Cornici a scomparsa** le accende e le spegne. Barra principale, Impostazioni, Volumi e Verifica tengono la cornice normale.\n\n**Decodificatori CW separati**\n- Uno per slice, in una finestra propria senza cornice, su una o più righe. La riga in fondo alla finestra QSO non c'è più.\n- Con il tasto destro: colore del testo e dello sfondo, dimensione del carattere, trasparenza del solo sfondo, sempre in primo piano.\n- Un clic su un nominativo lo mette nella casella. Trascinando il testo la finestra si sposta.\n\n**Versioni beta**\n- Impostazioni > Programma > **Ricevi le versioni beta**. Chi non la accende riceve solo le versioni definitive.",
+ "beta": 1
+}
