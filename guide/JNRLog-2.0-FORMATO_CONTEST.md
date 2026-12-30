@@ -28,6 +28,7 @@ Il file contiene solo regole: nessun nominativo di stazione, nessun log, nessuna
 | `Dates` | no | formato 3: tutti i turni dell'anno, `[{ "StartUtc", "EndUtc" }]`, al posto di `When` |
 | `Sessions` | no | formato 3: i periodi validi se ci sono pause, `[{ "At": 0, "Minutes": 180 }]`, in minuti dall'inizio |
 | `PlainCall` | no | formato 3: il proprio nominativo non può avere /P, /QRP e simili |
+| `Section` | no | da v1.0: nel Cabrillo `LOCATION` è il codice della sezione ARI, o `NM` |
 | `RcvdOnly` | no | formato 3: nel Cabrillo dopo il proprio nominativo va solo il rapporto |
 | `Categories` | sì | `Id`, `Name`, `Modes`, `Bands` (vuoto = tutte), `Multi`, `Cab` (righe `CATEGORY-…` del Cabrillo) |
 | `Sigle` | se serve | l'elenco delle sigle, una per riga |
