@@ -14,10 +14,10 @@ Qui c'è solo l'ultima versione, con le sue note. Prima di un contest fai una pr
 
 Molti contest, non solo il CQ Bande Basse Italia: Marconi Club Day, WW PMC, RSGB AFS, YB DX, 40/80, CQ WW, CQ WPX, CQ 160, ARRL, IARU HF, ARI DX, OK1WC Memorial e altri. L'elenco dei nominativi italiani con la provincia è già dentro.
 
-**[Scarica JNRLog 2.0 v1.0.2](https://github.com/IU4JNR/JNRLog-installer/raw/file-2.0/JNRLog-2.0_v1.0.2_Setup.exe)**
+**[Scarica JNRLog 2.0 v1.1](https://github.com/IU4JNR/JNRLog-installer/raw/file-2.0/JNRLog-2.0_v1.1_Setup.exe)**
 
 - Prima di una gara fai qualche QSO in un log di prova con la tua radio. AziLoop, RIT, filtro, APF e NR sono stati provati solo con apparati simulati.
-- Per il CQ Bande Basse Italia di gennaio 2027 usa la V1.1. Le due versioni si installano una accanto all'altra, ma non tenerle aperte insieme.
+- Per il CQ Bande Basse Italia di gennaio 2027 usa la vecchia JNRLog V1.1, che è un programma a parte e non la 2.0 versione 1.1. Le due versioni si installano una accanto all'altra, ma non tenerle aperte insieme.
 - [Guida rapida](guide/JNRLog-2.0-Guida-rapida.pdf), [manuale completo](guide/JNRLog-2.0-Manuale-completo.pdf), [foglio rapido](guide/JNRLog-2.0-Foglio-rapido.pdf), [formato delle schede dei contest](guide/JNRLog-2.0-FORMATO_CONTEST.md)
 
 ## Guide e manuali della V1.1
