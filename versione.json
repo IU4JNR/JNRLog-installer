@@ -1,8 +1,8 @@
 {
- "versione": "1.3",
- "file": "JNRLog-2.0_v1.3_Setup.exe",
- "byte": 90347138,
- "sha256": "c5e51c9d2d20b3a4559df46f0937680f9cbe02d07f920d53f367575ecb3c7a97",
- "url": "https://raw.githubusercontent.com/IU4JNR/JNRLog-installer/file-2.0/JNRLog-2.0_v1.3_Setup.exe",
- "note": "- **Grab in RTTY**, in Run e in S&P, anche senza Autorun: il primo nominativo va nella casella, il suo scambio nella casella dello scambio, chi chiama dopo nel call stack. F11 prende il prossimo. Quello che scrivi tu non viene toccato, e il grab non trasmette.\n- **Finestra RTTY**: nominativi con i colori degli spot, scambi in viola. La sintonia si vede con le due ellissi classiche, una per tono. Le lettere di rumore dopo la fine di un messaggio non compaiono più come trasmesse.\n- **Skimmer anche in RTTY**, da solo secondo il contest: gli spot vanno nella finestra Spot, sul panadapter, in rete e sul telnet.\n- **RIT automatico**: in Run, in CW e RTTY, la ricezione si sposta su chi risponde fuori frequenza e torna a zero a QSO finito. Serve lo skimmer acceso. Si spegne con Auto nella riga del RIT; le frecce hanno la precedenza.\n- **Nominativi di tre caratteri**, come G5T: se sono verificati vengono evidenziati e presi dal grab, e Invio non manda il punto interrogativo. Se non lo sono, Invio chiede conferma con il ?.\n- **Barre dei titoli** di nuovo sempre visibili. Chi le vuole a scomparsa le riaccende da Finestre > Cornici a scomparsa.\n- **Logo nuovo.**"
+ "versione": "1.4",
+ "file": "JNRLog-2.0_v1.4_Setup.exe",
+ "byte": 90355113,
+ "sha256": "aada3cfbdd58400bbfb495c22e8aa843fdb483d85e973320dff025cd933166bc",
+ "url": "https://raw.githubusercontent.com/IU4JNR/JNRLog-installer/file-2.0/JNRLog-2.0_v1.4_Setup.exe",
+ "note": "- **Chi sta chiamando si vede subito**: se in una trasmissione si sente CQ, TEST, CQ TEST o QRZ?, il pallino della stazione negli spot lampeggia in rosso fino alla fine di quella trasmissione. Vale in CW e in RTTY, per le stazioni sentite dallo skimmer.\n- **Avviso di aggiornamento**: all'avvio, e solo allora, JNRLog guarda se c'è una versione nuova. Se c'è, il pulsante si colora e diventa \"Aggiorna alla v…\"; con il puntatore sopra si leggono le novità. Senza internet non dice niente.\n- **Un clic e fa da solo**: scarica, controlla il file, aspetta la fine della trasmissione, installa e riparte. Ritrovi lo stesso log, le finestre e le impostazioni, anche quelle non salvate. Windows chiede comunque il permesso di installare.\n- **Chiede conferma** solo se il contest è in corso o se in rete ci sono altre postazioni. In rete, dopo l'aggiornamento si rientra dalla prima schermata.\n- Se al permesso di Windows rispondi No, JNRLog resta aperto com'era."
 }
