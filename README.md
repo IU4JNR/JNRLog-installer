@@ -6,7 +6,7 @@ Logger da contest per FlexRadio (SmartSDR) e SunSDR (TCI), di IU4JNR. Windows 10
 
 <a id="jnrlog-20-beta"></a>
 
-**[Scarica JNRLog 2.0 v1.6](https://github.com/IU4JNR/JNRLog-installer/raw/file-2.0/JNRLog-2.0_v1.6.1_Setup.exe)**
+**[Scarica JNRLog 2.0 v1.6.1](https://github.com/IU4JNR/JNRLog-installer/raw/file-2.0/JNRLog-2.0_v1.6.1_Setup.exe)**
 
 Versione precedente, per tornare indietro: [v1.6](https://github.com/IU4JNR/JNRLog-installer/raw/file-2.0/JNRLog-2.0_v1.6_Setup.exe). Si installa sopra a quella nuova; log e impostazioni restano.
 
