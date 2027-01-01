@@ -1,27 +1,27 @@
-# JNRLog - installer
+# JNRLog 2
 
 Logger da contest per FlexRadio (SmartSDR) e SunSDR (TCI), di IU4JNR. Windows 10/11 a 64 bit.
 
-**[Scarica JNRLog V1.1](https://github.com/IU4JNR/JNRLog-installer/raw/file/JNRLog_V1.1_Setup.exe)**
-
-Chi ha già JNRLog dalla versione 0.8.5 in poi può premere **Aggiorna** nella barra dei comandi.
-
-Qui c'è solo l'ultima versione, con le sue note. Prima di un contest fai una prova con un log di prova e la tua radio.
-
 <a id="jnrlog-20-beta"></a>
 
-## JNRLog 2.0
+**[Scarica JNRLog 2.0 v1.2](https://github.com/IU4JNR/JNRLog-installer/raw/file-2.0/JNRLog-2.0_v1.2_Setup.exe)**
 
-Molti contest, non solo il CQ Bande Basse Italia: Marconi Club Day, WW PMC, RSGB AFS, YB DX, 40/80, CQ WW, CQ WPX, CQ 160, ARRL, IARU HF, ARI DX, OK1WC Memorial e altri. L'elenco dei nominativi italiani con la provincia è già dentro.
+Molti contest: CQ Bande Basse Italia, Marconi Club Day, WW PMC, RSGB AFS, YB DX, 40/80, CQ WW, CQ WPX, CQ 160, ARRL, IARU HF, ARI DX, OK1WC Memorial e altri. L'elenco dei nominativi italiani con la provincia è già dentro.
 
-**[Scarica JNRLog 2.0 v1.1](https://github.com/IU4JNR/JNRLog-installer/raw/file-2.0/JNRLog-2.0_v1.1_Setup.exe)**
+- Prima di una gara fai qualche QSO in un log di prova con la tua radio. AziLoop, RIT, filtro, APF, NR e il pallino TX degli spot sono stati provati solo con apparati simulati.
+- Dalla v1.2 il tasto **Aggiorna** installa da solo le versioni nuove. Da una 2.0 precedente scarica l'installatore da qui.
+- In rete tutte le postazioni devono avere la stessa versione.
 
-- Prima di una gara fai qualche QSO in un log di prova con la tua radio. AziLoop, RIT, filtro, APF e NR sono stati provati solo con apparati simulati.
-- Per il CQ Bande Basse Italia di gennaio 2027 usa la vecchia JNRLog V1.1, che è un programma a parte e non la 2.0 versione 1.1. Le due versioni si installano una accanto all'altra, ma non tenerle aperte insieme.
-- [Guida rapida](guide/JNRLog-2.0-Guida-rapida.pdf), [manuale completo](guide/JNRLog-2.0-Manuale-completo.pdf), [foglio rapido](guide/JNRLog-2.0-Foglio-rapido.pdf), [formato delle schede dei contest](guide/JNRLog-2.0-FORMATO_CONTEST.md)
+## Guide
 
-## Guide e manuali della V1.1
+- [Guida rapida](guide/JNRLog-2.0-Guida-rapida.pdf)
+- [Manuale completo](guide/JNRLog-2.0-Manuale-completo.pdf)
+- [Foglio rapido](guide/JNRLog-2.0-Foglio-rapido.pdf): tasti e macro, un A4 fronte e retro
+- [Formato delle schede dei contest](guide/JNRLog-2.0-FORMATO_CONTEST.md)
 
-- [Manuale rapido](guide/JNRLog_Manuale_rapido.pdf): tasti, colori, messaggi e fine contest, in 8 pagine
-- [Guida alla configurazione](guide/JNRLog_Guida_alla_configurazione.pdf): singolo operatore, multi, CW, SSB, due slice, FlexRadio, SunSDR via TCI, RF2K-S
-- [Elenco delle funzioni](guide/JNRLog_Elenco_funzioni.pdf)
+## Archivio: JNRLog V1.1
+
+La vecchia JNRLog V1.1 non viene più aggiornata: JNRLog 2 la sostituisce. Chi ce l'ha può premere **Aggiorna** nella barra dei comandi, che installa JNRLog 2 accanto. Al primo avvio JNRLog 2 ne copia le impostazioni e non la tocca. Non tenere aperti insieme i due programmi: usano le stesse porte di rete.
+
+- [Installatore della V1.1](https://github.com/IU4JNR/JNRLog-installer/raw/file/JNRLog_V1.1_Setup.exe)
+- [Manuale rapido](guide/JNRLog_Manuale_rapido.pdf), [guida alla configurazione](guide/JNRLog_Guida_alla_configurazione.pdf), [elenco delle funzioni](guide/JNRLog_Elenco_funzioni.pdf)
