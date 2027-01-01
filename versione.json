@@ -1,8 +1,8 @@
 {
- "versione": "1.6.1",
- "file": "JNRLog-2.0_v1.6.1_Setup.exe",
- "byte": 90429604,
- "sha256": "d5aa2bc0562fc2d6449492bd01c0e507d8fcf2514a9ac175618c18cc53d91f31",
- "url": "https://raw.githubusercontent.com/IU4JNR/JNRLog-installer/file-2.0/JNRLog-2.0_v1.6.1_Setup.exe",
- "note": "- **Menù più semplici**: Log, Contest, Finestre, Impostazioni, Profilo, Aggiorna, Aiuto. Le finestre sono divise in Operare, Risultati e Stazione.\n- **Impostazioni**: una finestra sola, in quattro gruppi, con la casella **Cerca**: scrivi PTT e compaiono tutte le voci che lo riguardano. Macro, messaggi vocali, elenchi e profili si aprono da lì. L'attesa dopo il PTT è anche nella scheda RTTY.\n- **Profilo**: il nome di quello in uso si legge nella barra. **Profilo > Salva** conserva impostazioni e disposizione delle finestre, insieme o una alla volta.\n- **Spie**: un clic apre comandi e impostazioni di quel collegamento. Da Radio si collega e si scollega.\n- **Tasto destro** su una finestra: le sue impostazioni, i caratteri e l'aiuto.\n- **Aiuto di ogni finestra, in italiano e in inglese**: che cosa fa e come si usa. Si apre con Maiusc+F1, con il tasto destro, con il pulsante ? o dal menù Aiuto. Quello della finestra RTTY spiega il collegamento con FlexRadio e con il TCI."
+ "versione": "1.6.2",
+ "file": "JNRLog-2.0_v1.6.2_Setup.exe",
+ "byte": 90445940,
+ "sha256": "697e68d01cf1bcc8520e01f35e2b5ea61211de79001b28e90e137a2fef081c23",
+ "url": "https://raw.githubusercontent.com/IU4JNR/JNRLog-installer/file-2.0/JNRLog-2.0_v1.6.2_Setup.exe",
+ "note": "- **Registrazione dei QSO**: si sente tutto, da chi ti chiama a dopo lo scambio. In Run comincia dalla fine della tua ultima trasmissione; altrimenti da 5 a 30 secondi prima del nominativo, a scelta. La coda si conta da quando finisce la tua chiusura e non si perde più. Nel riascolto le tue trasmissioni, che sono silenzio, durano mezzo secondo.\n- **Colonna Decodificato**: il testo di tutto il QSO, da poco prima del nominativo a dopo lo scambio, invece di 4 secondi. Si completa qualche secondo dopo la chiusura. Resta fuori dal Cabrillo.\n- **Wattmetro WaveNode WN-2 e WN-2d**: finestra con potenza di picco e media, riflessa e SWR, spia e avviso di SWR alto. Si legge dal programma WaveNode, che deve restare aperto sullo stesso PC.\n- **RTTY**: i toni partono solo quando la radio conferma di trasmettere. L'attesa dopo il PTT ha la sua voce nella scheda RTTY, e in Diagnostica si leggono i tempi misurati dell'ultimo messaggio.\n- **Spot**: il pallino di chi chiama CQ, TEST o QRZ è giallo fisso, non più rosso lampeggiante."
 }
