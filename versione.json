@@ -1,8 +1,8 @@
 {
- "versione": "1.2",
- "file": "JNRLog-2.0_v1.2_Setup.exe",
- "byte": 90173575,
- "sha256": "ebc063c90c79c53ac862c05c7d89fd7194105a447abbc86821fb5235762945a7",
- "url": "https://raw.githubusercontent.com/IU4JNR/JNRLog-installer/file-2.0/JNRLog-2.0_v1.2_Setup.exe",
- "note": "- **JNRLog 2 è l'unica versione.** La vecchia JNRLog V1.1 è archiviata: non riceve più aggiornamenti.\n- **Aggiorna** scarica la versione nuova, chiede conferma e la installa: il log resta al suo posto. Dalla V1.1 lo stesso tasto installa JNRLog 2, che si mette accanto e ne copia le impostazioni.\n- **Manuale**: nuove parti su CQ Bande Basse Italia, prova della radio via TCI, messa in servizio dell'RF2K-S e problemi di collegamento, riprese dalla guida della V1.1."
+ "versione": "1.3",
+ "file": "JNRLog-2.0_v1.3_Setup.exe",
+ "byte": 90347138,
+ "sha256": "c5e51c9d2d20b3a4559df46f0937680f9cbe02d07f920d53f367575ecb3c7a97",
+ "url": "https://raw.githubusercontent.com/IU4JNR/JNRLog-installer/file-2.0/JNRLog-2.0_v1.3_Setup.exe",
+ "note": "- **Grab in RTTY**, in Run e in S&P, anche senza Autorun: il primo nominativo va nella casella, il suo scambio nella casella dello scambio, chi chiama dopo nel call stack. F11 prende il prossimo. Quello che scrivi tu non viene toccato, e il grab non trasmette.\n- **Finestra RTTY**: nominativi con i colori degli spot, scambi in viola. La sintonia si vede con le due ellissi classiche, una per tono. Le lettere di rumore dopo la fine di un messaggio non compaiono più come trasmesse.\n- **Skimmer anche in RTTY**, da solo secondo il contest: gli spot vanno nella finestra Spot, sul panadapter, in rete e sul telnet.\n- **RIT automatico**: in Run, in CW e RTTY, la ricezione si sposta su chi risponde fuori frequenza e torna a zero a QSO finito. Serve lo skimmer acceso. Si spegne con Auto nella riga del RIT; le frecce hanno la precedenza.\n- **Nominativi di tre caratteri**, come G5T: se sono verificati vengono evidenziati e presi dal grab, e Invio non manda il punto interrogativo. Se non lo sono, Invio chiede conferma con il ?.\n- **Barre dei titoli** di nuovo sempre visibili. Chi le vuole a scomparsa le riaccende da Finestre > Cornici a scomparsa.\n- **Logo nuovo.**"
 }

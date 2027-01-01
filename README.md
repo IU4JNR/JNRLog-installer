@@ -1,14 +1,16 @@
+<img src="logo.png" width="160" alt="Logo di JNRLog 2.0">
+
 # JNRLog 2
 
 Logger da contest per FlexRadio (SmartSDR) e SunSDR (TCI), di IU4JNR. Windows 10/11 a 64 bit.
 
 <a id="jnrlog-20-beta"></a>
 
-**[Scarica JNRLog 2.0 v1.2](https://github.com/IU4JNR/JNRLog-installer/raw/file-2.0/JNRLog-2.0_v1.2_Setup.exe)**
+**[Scarica JNRLog 2.0 v1.3](https://github.com/IU4JNR/JNRLog-installer/raw/file-2.0/JNRLog-2.0_v1.3_Setup.exe)**
 
 Molti contest: CQ Bande Basse Italia, Marconi Club Day, WW PMC, RSGB AFS, YB DX, 40/80, CQ WW, CQ WPX, CQ 160, ARRL, IARU HF, ARI DX, OK1WC Memorial e altri. L'elenco dei nominativi italiani con la provincia è già dentro.
 
-- Prima di una gara fai qualche QSO in un log di prova con la tua radio. AziLoop, RIT, filtro, APF, NR e il pallino TX degli spot sono stati provati solo con apparati simulati.
+- Prima di una gara fai qualche QSO in un log di prova con la tua radio. AziLoop, RIT, filtro, APF, NR, il pallino TX degli spot, lo skimmer e il grab in RTTY e il RIT automatico sono stati provati solo con apparati simulati.
 - Dalla v1.2 il tasto **Aggiorna** installa da solo le versioni nuove. Da una 2.0 precedente scarica l'installatore da qui.
 - In rete tutte le postazioni devono avere la stessa versione.
 
