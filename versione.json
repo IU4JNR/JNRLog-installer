@@ -1,8 +1,8 @@
 {
- "versione": "1.6.2",
- "file": "JNRLog-2.0_v1.6.2_Setup.exe",
- "byte": 90445940,
- "sha256": "697e68d01cf1bcc8520e01f35e2b5ea61211de79001b28e90e137a2fef081c23",
- "url": "https://raw.githubusercontent.com/IU4JNR/JNRLog-installer/file-2.0/JNRLog-2.0_v1.6.2_Setup.exe",
- "note": "- **Registrazione dei QSO**: si sente tutto, da chi ti chiama a dopo lo scambio. In Run comincia dalla fine della tua ultima trasmissione; altrimenti da 5 a 30 secondi prima del nominativo, a scelta. La coda si conta da quando finisce la tua chiusura e non si perde più. Nel riascolto le tue trasmissioni, che sono silenzio, durano mezzo secondo.\n- **Colonna Decodificato**: il testo di tutto il QSO, da poco prima del nominativo a dopo lo scambio, invece di 4 secondi. Si completa qualche secondo dopo la chiusura. Resta fuori dal Cabrillo.\n- **Wattmetro WaveNode WN-2 e WN-2d**: finestra con potenza di picco e media, riflessa e SWR, spia e avviso di SWR alto. Si legge dal programma WaveNode, che deve restare aperto sullo stesso PC.\n- **RTTY**: i toni partono solo quando la radio conferma di trasmettere. L'attesa dopo il PTT ha la sua voce nella scheda RTTY, e in Diagnostica si leggono i tempi misurati dell'ultimo messaggio.\n- **Spot**: il pallino di chi chiama CQ, TEST o QRZ è giallo fisso, non più rosso lampeggiante."
+ "versione": "1.6.3",
+ "file": "JNRLog-2.0_v1.6.3_Setup.exe",
+ "byte": 90445276,
+ "sha256": "e398e07a62a539635e00263e69cf7d090bd991933e807b645e05db0580bdc0a4",
+ "url": "https://raw.githubusercontent.com/IU4JNR/JNRLog-installer/file-2.0/JNRLog-2.0_v1.6.3_Setup.exe",
+ "note": "- **Wattmetro più compatto**: watt e SWR grandi, due barre sottili, media e riflessa in piccolo. L'altezza è circa la metà.\n- **Fondo scala 1200 W e zona rossa**: oltre i 1000 W la barra e i watt diventano rossi. I due valori si cambiano in Impostazioni > Wattmetro. È solo un avviso a vista.\n- **Diagnostica**: le righe con il titolo lungo non si attaccano più al testo."
 }
