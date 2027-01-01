@@ -6,7 +6,7 @@ Logger da contest per FlexRadio (SmartSDR) e SunSDR (TCI), di IU4JNR. Windows 10
 
 <a id="jnrlog-20-beta"></a>
 
-**[Scarica JNRLog 2.0 v1.4](https://github.com/IU4JNR/JNRLog-installer/raw/file-2.0/JNRLog-2.0_v1.4_Setup.exe)**
+**[Scarica JNRLog 2.0 v1.5](https://github.com/IU4JNR/JNRLog-installer/raw/file-2.0/JNRLog-2.0_v1.5_Setup.exe)**
 
 Molti contest: CQ Bande Basse Italia, Marconi Club Day, WW PMC, RSGB AFS, YB DX, 40/80, CQ WW, CQ WPX, CQ 160, ARRL, IARU HF, ARI DX, OK1WC Memorial e altri. L'elenco dei nominativi italiani con la provincia è già dentro.
 
