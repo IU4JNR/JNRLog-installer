@@ -30,7 +30,10 @@ Il file contiene solo regole: nessun nominativo di stazione, nessun log, nessuna
 | `PlainCall` | no | formato 3: il proprio nominativo non può avere /P, /QRP e simili |
 | `Section` | no | da v1.0: nel Cabrillo `LOCATION` è il codice della sezione ARI, o `NM` |
 | `RcvdOnly` | no | formato 3: nel Cabrillo dopo il proprio nominativo va solo il rapporto |
-| `Categories` | sì | `Id`, `Name`, `Modes`, `Bands` (vuoto = tutte), `Multi`, `Cab` (righe `CATEGORY-…` del Cabrillo) |
+| `Categories` | sì | `Id`, `Name`, `Modes`, `Bands` (vuoto = tutte), `Multi`, `Cab` (righe `CATEGORY-…` del Cabrillo); da v1.5 `Hours`, le ore lavorabili (0 = tutto il contest) |
+| `DueHours` | no | da v1.5: entro quante ore dalla fine va mandato il log |
+| `OffMinutes`, `OffMax` | no | da v1.5: pausa minima in minuti (30 se manca) e quante pause contano, le più lunghe (0 = tutte) |
+| `Overlays`, `OverlayHours` | no | da v1.5: overlay ammessi con il nome del Cabrillo, `["TB-WIRES", "ROOKIE"]`, e quelli con un loro limite, `{ "CLASSIC": 24 }` |
 | `Sigle` | se serve | l'elenco delle sigle, una per riga |
 | `ListName` | no | come si chiama una sigla: `"provincia"`, `"città PMC"`… |
 | `Alias` | no | altri modi di scrivere una sigla: `{ "PEI": "PE" }` |
@@ -121,4 +124,4 @@ I file del catalogo, in `JNRLog/Data/contests`, sono altri esempi completi.
 
 ## Che cosa il formato non descrive
 
-Digitali diversi dall'RTTY, scambi di due parti insieme (zona e stato), VHF con punti a chilometro, tempo massimo di operazione, progressivi separati per banda, regole dei 10 minuti.
+Digitali diversi dall'RTTY, scambi di due parti insieme (zona e stato), VHF con punti a chilometro, progressivi separati per banda, regole dei 10 minuti.
