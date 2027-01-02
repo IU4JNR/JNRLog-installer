@@ -1,8 +1,8 @@
 {
- "versione": "1.6.3",
- "file": "JNRLog-2.0_v1.6.3_Setup.exe",
- "byte": 90445276,
- "sha256": "e398e07a62a539635e00263e69cf7d090bd991933e807b645e05db0580bdc0a4",
- "url": "https://raw.githubusercontent.com/IU4JNR/JNRLog-installer/file-2.0/JNRLog-2.0_v1.6.3_Setup.exe",
- "note": "- **Wattmetro più compatto**: watt e SWR grandi, due barre sottili, media e riflessa in piccolo. L'altezza è circa la metà.\n- **Fondo scala 1200 W e zona rossa**: oltre i 1000 W la barra e i watt diventano rossi. I due valori si cambiano in Impostazioni > Wattmetro. È solo un avviso a vista.\n- **Diagnostica**: le righe con il titolo lungo non si attaccano più al testo."
+ "versione": "1.6.4",
+ "file": "JNRLog-2.0_v1.6.4_Setup.exe",
+ "byte": 90464568,
+ "sha256": "97d491ef3b5287b0cda7de775ad66a409ef2c9bc9b52fc5af58e02af141fca17",
+ "url": "https://raw.githubusercontent.com/IU4JNR/JNRLog-installer/file-2.0/JNRLog-2.0_v1.6.4_Setup.exe",
+ "note": "- **F3 in Run chiude e salva** il QSO. Se manca lo scambio avvisa; premuto ancora trasmette senza salvare. A casella vuota ripete soltanto la chiusura.\n- **Pulsante Salva** accanto allo scambio: mette il QSO in log senza trasmettere.\n- **RIT automatico in CW graduale**: passi di 5 Hz invece di un salto solo. In RTTY resta il salto unico.\n- **FlexControl**: con due finestre QSO la manopola segue la slice della finestra attiva.\n- **Casella Telnet** nella finestra Spot: nasconde gli spot che ha solo il cluster.\n- **Skimmer**: un menù e il **Filtro country**, con i country scelti da un elenco e i preset con un nome. Vale anche per gli spot del cluster.\n- **Call da bloccare**, con i jolly: `*WWA` o `*FTA` tolgono dagli spot tutti quelli che finiscono così, anche dal cluster.\n- **Precedenza allo skimmer**: una stazione segnalata dal cluster e sentita dallo skimmer resta dello skimmer finché il suo spot è vivo.\n- **Wattmetro anche dall'ACOM con eBox**: potenza, riflessa, SWR, stato, temperatura e pilotaggio, letti in rete senza password."
 }
