@@ -6,9 +6,9 @@ Logger da contest per FlexRadio (SmartSDR) e SunSDR (TCI), di IU4JNR. Windows 10
 
 <a id="jnrlog-20-beta"></a>
 
-**[Scarica JNRLog 2.0 v1.6.4](https://github.com/IU4JNR/JNRLog-installer/raw/file-2.0/JNRLog-2.0_v1.6.4_Setup.exe)**
+**[Scarica JNRLog 2.0 v1.6.5](https://github.com/IU4JNR/JNRLog-installer/raw/file-2.0/JNRLog-2.0_v1.6.5_Setup.exe)**
 
-Versioni precedenti, per tornare indietro: [v1.6.3](https://github.com/IU4JNR/JNRLog-installer/raw/file-2.0/JNRLog-2.0_v1.6.3_Setup.exe), [v1.6.2](https://github.com/IU4JNR/JNRLog-installer/raw/file-2.0/JNRLog-2.0_v1.6.2_Setup.exe), [v1.6.1](https://github.com/IU4JNR/JNRLog-installer/raw/file-2.0/JNRLog-2.0_v1.6.1_Setup.exe), [v1.6](https://github.com/IU4JNR/JNRLog-installer/raw/file-2.0/JNRLog-2.0_v1.6_Setup.exe). Si installano sopra a quella nuova; log e impostazioni restano.
+Versioni precedenti, per tornare indietro: [v1.6.4](https://github.com/IU4JNR/JNRLog-installer/raw/file-2.0/JNRLog-2.0_v1.6.4_Setup.exe), [v1.6.3](https://github.com/IU4JNR/JNRLog-installer/raw/file-2.0/JNRLog-2.0_v1.6.3_Setup.exe), [v1.6.2](https://github.com/IU4JNR/JNRLog-installer/raw/file-2.0/JNRLog-2.0_v1.6.2_Setup.exe), [v1.6.1](https://github.com/IU4JNR/JNRLog-installer/raw/file-2.0/JNRLog-2.0_v1.6.1_Setup.exe), [v1.6](https://github.com/IU4JNR/JNRLog-installer/raw/file-2.0/JNRLog-2.0_v1.6_Setup.exe). Si installano sopra a quella nuova; log e impostazioni restano.
 
 Molti contest: CQ Bande Basse Italia, Marconi Club Day, WW PMC, RSGB AFS, YB DX, 40/80, CQ WW, CQ WPX, CQ 160, ARRL, IARU HF, ARI DX, OK1WC Memorial e altri. L'elenco dei nominativi italiani con la provincia è già dentro.
 
